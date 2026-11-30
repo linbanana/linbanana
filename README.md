@@ -18,4 +18,17 @@ Here are some ideas to get you started:
 ![profile views](https://komarev.com/ghpvc/?username=linbanana)
 
 <!-- OSS_CONTRIBUTIONS_START -->
+
+## Open-Source Contributions
+
+**[memoria-persistente-auto-memory-saver-enhanced](https://github.com/asturwebs/memoria-persistente-auto-memory-saver-enhanced) (🧠 Memoria persistente para OpenWebUI con AI Behavior Control Universal. Testing   de 30 modelos IA - memoria automática funciona en TODOS, slash commands perfectos en 11 modelos   excelentes. Google/Gemini lideran compatibilidad (5/11). Enterprise-ready con thread safety y terminología   profesional.)**
+
+* [#4](https://github.com/asturwebs/memoria-persistente-auto-memory-saver-enhanced/pull/4): Translate all Spanish comments and user interface text to English
+* [#2](https://github.com/asturwebs/memoria-persistente-auto-memory-saver-enhanced/pull/2): feat: Add bilingual documentation (ES→EN) with Chinese comments
+
+**[openwebui-extensions](https://github.com/Fu-Jie/openwebui-extensions) (A collection of enhancements, plugins, and prompts for Open WebUI, developed and curated for personal use to extend functionality and improve experience.)**
+
+* [#107](https://github.com/Fu-Jie/openwebui-extensions/pull/107): fix(db): resolve async database compatibility in Open WebUI >= 0.9.0 / v0.10.1
+
+
 <!-- OSS_CONTRIBUTIONS_END -->
