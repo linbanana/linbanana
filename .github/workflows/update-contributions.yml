@@ -1,0 +1,27 @@
+name: Update OSS Contributions
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 0 * * 1"
+
+permissions:
+  contents: write
+
+jobs:
+  update-contributions:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate contributions
+        uses: CuriousLearner/oss-contributions-action@v1
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          config_file: ".contributions.yml"
+
+      - name: Commit README changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git diff --quiet README.md || (git add README.md && git commit -m "docs: update open-source contributions" && git push)
