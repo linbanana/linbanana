@@ -1,4 +1,3 @@
-```markdown
 ### Hi 👋
 
 <!--
@@ -36,4 +35,3 @@ Here are some ideas to get you started:
 ### Selected Release Credit
 
 * **[Inline Visualizer v2.2.4](https://github.com/Classic298/open-webui-plugins/tree/main/inline-visualizer-v2)** — The HTML export fix shipped in [release v1.0.46](https://github.com/Classic298/open-webui-plugins/releases/tag/v1.0.46), with @linbanana credited as co-author. The original [PR #107](https://github.com/Classic298/open-webui-plugins/pull/107) was closed without merging.
-```
