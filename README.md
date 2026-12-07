@@ -30,6 +30,7 @@ Here are some ideas to get you started:
 
 * [#107](https://github.com/Fu-Jie/openwebui-extensions/pull/107): fix(db): resolve async database compatibility in Open WebUI >= 0.9.0 / v0.10.1
 
+
 <!-- OSS_CONTRIBUTIONS_END -->
 
 ### Selected Release Credit
