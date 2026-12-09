@@ -26,6 +26,10 @@ Here are some ideas to get you started:
 * [#4](https://github.com/asturwebs/memoria-persistente-auto-memory-saver-enhanced/pull/4): Translate all Spanish comments and user interface text to English
 * [#2](https://github.com/asturwebs/memoria-persistente-auto-memory-saver-enhanced/pull/2): feat: Add bilingual documentation (ES→EN) with Chinese comments
 
+**[open-webui](https://github.com/open-webui/open-webui) (User-friendly AI Interface (Supports Ollama, OpenAI API, ...))**
+
+* [#35940](https://github.com/open-webui/open-webui/pull/35940): i18n(zh): clarify chat sharing permissions
+
 **[openwebui-extensions](https://github.com/Fu-Jie/openwebui-extensions) (A collection of enhancements, plugins, and prompts for Open WebUI, developed and curated for personal use to extend functionality and improve experience.)**
 
 * [#107](https://github.com/Fu-Jie/openwebui-extensions/pull/107): fix(db): resolve async database compatibility in Open WebUI >= 0.9.0 / v0.10.1
