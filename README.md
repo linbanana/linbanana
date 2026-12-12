@@ -8,12 +8,6 @@ I build practical tools and extensions that make Open WebUI workflows smoother.
 
 [Personal blog](https://linbanana.github.io/linbananaBlog) · [All repositories](https://github.com/linbanana?tab=repositories)
 
-## Before / after
-
-| **Before · No Exporter** — download from Pyodide Files | **After · v0.2.0** — attached to chat |
-|:---:|:---:|
-| ![Before: download the generated PowerPoint from Pyodide Files](https://raw.githubusercontent.com/linbanana/open-webui-pyodide-file-exporter/main/OWUI_Pyodide_BEFORE.gif) | ![After: the PowerPoint is attached to the chat and displayed](https://raw.githubusercontent.com/linbanana/open-webui-pyodide-file-exporter/main/OWUI_Pyodide_AFTER.gif) |
-
 ## Featured projects
 
 | Project | What it does |
