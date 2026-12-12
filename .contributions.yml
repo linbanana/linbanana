@@ -1,5 +1,16 @@
 username: "linbanana"
 
+repo_overrides:
+  "asturwebs/memoria-persistente-auto-memory-saver-enhanced":
+    display_name: "Open WebUI Auto Memory Saver"
+    description: "Persistent memory and behavior tools for Open WebUI."
+  "open-webui/open-webui":
+    display_name: "Open WebUI"
+    description: "Open-source AI interface."
+  "Fu-Jie/openwebui-extensions":
+    display_name: "Open WebUI Extensions"
+    description: "Tools and extensions for Open WebUI."
+
 output:
   file: "README.md"
   heading: "## Open-Source Contributions"
