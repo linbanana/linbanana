@@ -1,24 +1,32 @@
-### Hi 👋
+# Hi, I'm linbanana 👋
 
-<!--
-**linbanana/linbanana** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build practical **Open WebUI tools, extensions, and file workflows**.
 
-Here are some ideas to get you started:
+[Personal blog](https://linbanana.github.io/linbananaBlog) · [Browse my projects](https://github.com/linbanana?tab=repositories)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured projects
 
-![profile views](https://komarev.com/ghpvc/?username=linbanana)
+### [Pyodide File Exporter](https://github.com/linbanana/open-webui-pyodide-file-exporter)
+
+Export files created in Open WebUI's browser-based Pyodide interpreter, attach them to a saved chat, and display them with the built-in `display_file` tool. A download link remains available as a fallback.
+
+[Open WebUI community page](https://openwebui.com/posts/pyodide_file_exporter_9f5ccb0f)
+
+### [Open Terminal Chat Exporter](https://github.com/linbanana/open-terminal-chat-exporter)
+
+Attach a file from Open Terminal to a saved chat without RAG indexing. The Terminal copy is removed only after the attachment is confirmed.
+
+[Open WebUI community page](https://openwebui.com/posts/open_terminal_chat_exporter_16af27d3)
+
+### [Open WebUI Plugins](https://github.com/linbanana/open-webui-plugins)
+
+A curated collection of Open WebUI plugins, tools, and workflow enhancements.
+
+### [Folder-Scoped Memory Isolation](https://github.com/linbanana/Folder-Scoped-Memory-Isolation-for-Open-WebUI)
+
+Keep Open WebUI memory retrieval scoped to the active chat folder.
 
 <!-- OSS_CONTRIBUTIONS_START -->
-
 ## Open-Source Contributions
 
 **[memoria-persistente-auto-memory-saver-enhanced](https://github.com/asturwebs/memoria-persistente-auto-memory-saver-enhanced) (🧠 Memoria persistente para OpenWebUI con AI Behavior Control Universal. Testing   de 30 modelos IA - memoria automática funciona en TODOS, slash commands perfectos en 11 modelos   excelentes. Google/Gemini lideran compatibilidad (5/11). Enterprise-ready con thread safety y terminología   profesional.)**
@@ -34,9 +42,8 @@ Here are some ideas to get you started:
 
 * [#107](https://github.com/Fu-Jie/openwebui-extensions/pull/107): fix(db): resolve async database compatibility in Open WebUI >= 0.9.0 / v0.10.1
 
-
 <!-- OSS_CONTRIBUTIONS_END -->
 
-### Selected Release Credit
+## Release credit
 
-* **[Inline Visualizer v2.2.4](https://github.com/Classic298/open-webui-plugins/tree/main/inline-visualizer-v2)** — The HTML export fix shipped in [release v1.0.46](https://github.com/Classic298/open-webui-plugins/releases/tag/v1.0.46), with @linbanana credited as co-author. The original [PR #107](https://github.com/Classic298/open-webui-plugins/pull/107) was closed without merging.
+The HTML export fix in [Inline Visualizer v2.2.4](https://github.com/Classic298/open-webui-plugins/tree/main/inline-visualizer-v2) shipped in [release v1.0.46](https://github.com/Classic298/open-webui-plugins/releases/tag/v1.0.46), with @linbanana credited as co-author. The original [PR #107](https://github.com/Classic298/open-webui-plugins/pull/107) was closed without merging.
