@@ -18,20 +18,22 @@ I build practical tools and extensions that make Open WebUI workflows smoother.
 | [🔒 Folder-Scoped Memory Isolation](https://github.com/linbanana/Folder-Scoped-Memory-Isolation-for-Open-WebUI) | Keep memory retrieval scoped to the active chat folder. |
 
 <!-- OSS_CONTRIBUTIONS_START -->
+
 ## Open-Source Contributions
+
+**[Open WebUI](https://github.com/open-webui/open-webui) (Open-source AI interface.)**
+
+* [#35940](https://github.com/open-webui/open-webui/pull/35940): i18n(zh): clarify chat sharing permissions
 
 **[Open WebUI Auto Memory Saver](https://github.com/asturwebs/memoria-persistente-auto-memory-saver-enhanced) (Persistent memory and behavior tools for Open WebUI.)**
 
 * [#4](https://github.com/asturwebs/memoria-persistente-auto-memory-saver-enhanced/pull/4): Translate all Spanish comments and user interface text to English
-* [#2](https://github.com/asturwebs/memoria-persistente-auto-memory-saver-enhanced/pull/2): Add bilingual documentation
-
-**[Open WebUI](https://github.com/open-webui/open-webui) (Open-source AI interface.)**
-
-* [#35940](https://github.com/open-webui/open-webui/pull/35940): Clarify Traditional Chinese chat-sharing permissions
+* [#2](https://github.com/asturwebs/memoria-persistente-auto-memory-saver-enhanced/pull/2): feat: Add bilingual documentation (ES→EN) with Chinese comments
 
 **[Open WebUI Extensions](https://github.com/Fu-Jie/openwebui-extensions) (Tools and extensions for Open WebUI.)**
 
-* [#107](https://github.com/Fu-Jie/openwebui-extensions/pull/107): Fix database compatibility with newer Open WebUI versions
+* [#107](https://github.com/Fu-Jie/openwebui-extensions/pull/107): fix(db): resolve async database compatibility in Open WebUI >= 0.9.0 / v0.10.1
+
 
 <!-- OSS_CONTRIBUTIONS_END -->
 
